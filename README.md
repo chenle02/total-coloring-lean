@@ -165,9 +165,9 @@ Songling Shan (see [`CITATION.cff`](CITATION.cff)). Copyright © 2026 Le Chen an
 file carries the standard Apache header, contributions are accepted under the same license, and Mathlib
 retains its own notices (see [`NOTICE`](NOTICE)).
 
-Parts of the Lean development and its documentation were written with AI coding assistance; the commits
-concerned name it in their `Co-Authored-By` lines. AI assistance is not human mathematical review: Lean
-compilation and the comparator check the stated theorems only.
+Parts of the Lean development and its documentation were written with AI coding assistance
+under Le Chen's direction; the commits concerned name it in their `Co-Authored-By` lines. AI assistance
+is not human mathematical review: Lean compilation and the comparator check the stated theorems only.
 
 [GitHub Sponsors](https://github.com/sponsors/chenle02) supports formalization maintenance, documentation,
 CI and cluster verification, and reproducible releases. Sponsorship does not affect theorem claims or
